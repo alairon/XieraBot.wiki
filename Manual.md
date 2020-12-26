@@ -9,7 +9,7 @@ The flag is required in servers and chats within the servers to differentiate be
 
 Displays urgent quests, concerts and ARKS League events from the event schedule. By default, it will gather the next five events and send a message to the location it was called from.
 
-The `<search term>` is optional, where you can enter what event item you would like the bot to search for you. For a list of available search items, please see the [list of valid terms](validSearchTerms)
+The `<search term>` is optional, where you can enter what event item you would like the bot to search for you. For a list of available search items, please see the [list of valid terms](Valid-Search-Terms)
 
 ## Casino
 `casino`
