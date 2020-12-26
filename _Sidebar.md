@@ -3,6 +3,6 @@
 [About](About)
 
 [Manual](Manual)
-<br/>&mdash;&nbsp;&nbsp;[Valid Search Terms](validSearchTerms)
+<br/>&mdash;&nbsp;&nbsp;[Valid Search Terms](Valid-Search-Terms)
 
 [Technical](Technical)
