@@ -1,7 +1,14 @@
 [Home](home) ➤ [Manual](manual) ➤ Valid Search Terms
 
-# Urgent Quests
+# Contents
+&ndash;&nbsp;[Urgent Quests](Valid-Search-Terms#urgent-quests)
+<br/>&nbsp;&nbsp;&mdash;&nbsp;[Exploration Based UQs](Valid-Search-Terms#exploration-based-uqs)
+<br/>&nbsp;&nbsp;&mdash;&nbsp;[Main Story UQs](Valid-Search-Terms#main-story-uqs)
+<br/>&nbsp;&nbsp;&mdash;&nbsp;[Mining Base Defense](Valid-Search-Terms#mining-base-defense)
+<br/>&ndash;&nbsp;[Concerts](Valid-Search-Terms#concerts)
+<br/>&ndash;&nbsp;[ARKS League](Valid-Search-Terms#arks-league)
 
+# Urgent Quests
 ## Exploration Based UQs
 | Title | Alternate Identifiers
 | --- | --- |
@@ -20,7 +27,7 @@
 | Festive Song for Winged Ones | Floating Continent UQ<br/>Thanksgiving Event |
 | Christmas on Ice | Tundra UQ<br/>Christmas Event<br/>Xmas<br/>Xmas Event |
 
-## Main Story-based UQs
+## Main Storybased UQs
 | Title | Alternate Identifiers |
 | --- | --- |
 | The Raging Obsidian Arm | Arms<br/>Dark Falz Elder<br/>Elder of the Unfathomable Abyss |
