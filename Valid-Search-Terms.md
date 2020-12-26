@@ -1,10 +1,8 @@
 [Home](home) ➤ [Manual](manual) ➤ Valid Search Terms
 
-# Searchable Terms
+# Urgent Quests
 
-## Urgent Quests
-
-### Exploration Based UQs
+## Exploration Based UQs
 | Title | Alternate Identifiers
 | --- | --- |
 | Gone with the Wind and Rain | Naverius UQ<br/>Wedding Event |
@@ -22,7 +20,7 @@
 | Festive Song for Winged Ones | Floating Continent UQ<br/>Thanksgiving Event |
 | Christmas on Ice | Tundra UQ<br/>Christmas Event<br/>Xmas<br/>Xmas Event |
 
-### Main Story-based UQs
+## Main Story-based UQs
 | Title | Alternate Identifiers |
 | --- | --- |
 | The Raging Obsidian Arm | Arms<br/>Dark Falz Elder<br/>Elder of the Unfathomable Abyss |
@@ -44,7 +42,7 @@
 
 > <sup>**</sup> Gemini is known as 'Double' in JP
 
-### Mining Base
+## Mining Base Defense
 | Title | Alternate Identifiers |
 | --- | --- |
 | Mining Base Defense Operations: Incursion | Mining Base 1<br/>MB1<br/>Incursion |
@@ -52,7 +50,7 @@
 | Mining Base Defense Operations: Ending | Mining Base 4<br/>MB4<br/>Ending<br/>Demise<br/>Dark Falz Apprentice|
 > Mining Base Defense Operations 2 is not available on the Global servers
 
-## Concerts
+# Concerts
 | Title | Alternate Identifiers |
 | --- | --- |
 | ARKS Festival | We're ARKS<br/>Rare Drop Koi-Koi<br/>ARKS Dance Festival |
@@ -64,7 +62,7 @@
 | Eternal Encore | Quna Special Live<br/>Eternal Encore Holiday Ver.<br/>Quna Christmas Live<br/>Xmas Live<br/>Xmas Ver |
 | Our Fighting/Eternal Encore | Quna Special Live |
 
-## ARKS League
+# ARKS League
 | Title | Alternate Identifiers |
 | --- | --- |
 | Defeat the Enemy | Draconian<br/>Nightfaller<br/>Oceanid<br/>Falspawn<br/>Supernatural |
