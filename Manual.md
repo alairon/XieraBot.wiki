@@ -19,7 +19,4 @@ Displays casino boosts. It gathers the next five boost events and return a messa
 ## Reset
 `reset`
 
-Due to that various different times things reset in the global version of PSO2, typing this command will display how much time there is until certain things reset.
-
-Currently supported items:
-Daily Crafting, Daily Fresh Finds, Daily Missions, Arkuma Slots, Daily Login Rewards, Daily limits for FUN Points, Daily Surpressions for Omega Masquerader and Primordial Darkness Sodam, Weekly Rankings (rare containers, personal quarters visits, timed attacks), Weekly Misisons, Tier Missions, Alliance Orders, Divide Quests, Extreme Quests (Heaven & Earth, Tainted Border, the Limited Shops for Buster Medals, Prize Medals, Battle Coins, Casino Coins, the monthly limited shops for Class EX Cubes and Divide Medals
+Due to that various different times things reset in the global version of PSO2, typing this command will display how much time there is until certain things reset. For a comprehensive list of what reset times are supported, please see [this list](Reset-Schedule)
