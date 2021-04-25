@@ -19,4 +19,4 @@ Displays casino boosts. It gathers the next five boost events and return a messa
 ## Reset
 `reset`
 
-Due to that various different times things reset in the global version of PSO2, typing this command will display how much time there is until certain things reset. For a comprehensive list of what reset times are supported, please see [this list](Reset-Schedule)
+Due to that various different times things reset in the global version of PSO2, typing this command will display how much time there is until certain things reset. For a comprehensive list of what reset times are supported, please see [this list](Reset-Schedule).
